@@ -1,6 +1,16 @@
-node_modules/
-dist/
-release/
+# Godot
+.godot/
+*.translation
+
+# Игровые данные (создаются во время игры)
 saves/
-*.log
+databases/
+
+# Экспорт
+build/
+*.exe
+*.pck
+
+# Системное
 .DS_Store
+*.log

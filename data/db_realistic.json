@@ -1,0 +1,105 @@
+{
+	"meta": {
+		"name": "Realistic 2026",
+		"author": "knyazvitaliy37",
+		"type": "realistic",
+		"fake_size_mb": 38
+	},
+	"teams": [
+		{
+			"name": "Vitality",
+			"tag": "VITA",
+			"color": "#ffd400",
+			"country": "FR",
+			"budget": 2000000,
+			"reputation": 200,
+			"best_map": "de_nuke",
+			"permban": "de_ancient",
+			"lineup_type": "classic",
+			"players": [
+				{
+					"nick": "ZywOo",
+					"real_name": "Mathieu Herbaut",
+					"country": "FR",
+					"age": 25,
+					"rating": 95,
+					"potential": 96,
+					"role": "sniper",
+					"reputation": 200,
+					"salary": 100000,
+					"contract_until": {"y": 2028, "m": 12},
+					"is_captain": false,
+					"leadership": 0
+				},
+				{
+					"nick": "apEX",
+					"real_name": "Dan Madesclaire",
+					"country": "FR",
+					"age": 33,
+					"rating": 83,
+					"potential": 83,
+					"role": "igl",
+					"reputation": 200,
+					"salary": 50000,
+					"contract_until": {"y": 2026, "m": 12},
+					"is_captain": true,
+					"leadership": 10
+				},
+				{
+					"nick": "flameZ",
+					"real_name": "Shahar Shushan",
+					"country": "IL",
+					"age": 22,
+					"rating": 89,
+					"potential": 91,
+					"role": "entry",
+					"reputation": 185,
+					"salary": 45000,
+					"contract_until": {"y": 2027, "m": 12},
+					"is_captain": false,
+					"leadership": 0
+				},
+				{
+					"nick": "ropz",
+					"real_name": "Robin Kool",
+					"country": "EE",
+					"age": 26,
+					"rating": 90,
+					"potential": 91,
+					"role": "lurker",
+					"reputation": 195,
+					"salary": 70000,
+					"contract_until": {"y": 2028, "m": 12},
+					"is_captain": false,
+					"leadership": 0
+				},
+				{
+					"nick": "mezii",
+					"real_name": "William Merriman",
+					"country": "UK",
+					"age": 27,
+					"rating": 85,
+					"potential": 86,
+					"role": "support",
+					"reputation": 180,
+					"salary": 40000,
+					"contract_until": {"y": 2027, "m": 12},
+					"is_captain": false,
+					"leadership": 0
+				}
+			],
+			"coach": {
+				"nick": "XTQZZZ",
+				"real_name": "Rémy Quoniam",
+				"country": "FR",
+				"age": 37,
+				"rating": 83,
+				"potential": 83,
+				"role": "coach",
+				"reputation": 190,
+				"salary": 30000,
+				"contract_until": {"y": 2027, "m": 12}
+			}
+		}
+	]
+}

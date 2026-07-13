@@ -1,0 +1,105 @@
+{
+	"meta": {
+		"name": "Classic",
+		"author": "TARHUN STUDIO",
+		"type": "classic",
+		"fake_size_mb": 0
+	},
+	"teams": [
+		{
+			"name": "Yellow Bees",
+			"tag": "YLWB",
+			"color": "#f5c542",
+			"country": "FR",
+			"budget": 2000000,
+			"reputation": 200,
+			"best_map": "de_nuke",
+			"permban": "de_ancient",
+			"lineup_type": "classic",
+			"players": [
+				{
+					"nick": "Zewo",
+					"real_name": "Matt Hero",
+					"country": "FR",
+					"age": 25,
+					"rating": 95,
+					"potential": 96,
+					"role": "sniper",
+					"reputation": 200,
+					"salary": 100000,
+					"contract_until": {"y": 2028, "m": 12},
+					"is_captain": false,
+					"leadership": 0
+				},
+				{
+					"nick": "arex",
+					"real_name": "Dam Nadecar",
+					"country": "FR",
+					"age": 33,
+					"rating": 83,
+					"potential": 83,
+					"role": "igl",
+					"reputation": 200,
+					"salary": 50000,
+					"contract_until": {"y": 2026, "m": 12},
+					"is_captain": true,
+					"leadership": 10
+				},
+				{
+					"nick": "flems",
+					"real_name": "Shahzod Sushil",
+					"country": "IL",
+					"age": 22,
+					"rating": 89,
+					"potential": 91,
+					"role": "entry",
+					"reputation": 185,
+					"salary": 45000,
+					"contract_until": {"y": 2027, "m": 12},
+					"is_captain": false,
+					"leadership": 0
+				},
+				{
+					"nick": "rope",
+					"real_name": "Robert Cool",
+					"country": "EE",
+					"age": 26,
+					"rating": 90,
+					"potential": 91,
+					"role": "lurker",
+					"reputation": 195,
+					"salary": 70000,
+					"contract_until": {"y": 2028, "m": 12},
+					"is_captain": false,
+					"leadership": 0
+				},
+				{
+					"nick": "mesii",
+					"real_name": "Billy Messiman",
+					"country": "UK",
+					"age": 27,
+					"rating": 85,
+					"potential": 86,
+					"role": "support",
+					"reputation": 180,
+					"salary": 40000,
+					"contract_until": {"y": 2027, "m": 12},
+					"is_captain": false,
+					"leadership": 0
+				}
+			],
+			"coach": {
+				"nick": "stazzz",
+				"real_name": "René Quantum",
+				"country": "FR",
+				"age": 37,
+				"rating": 83,
+				"potential": 83,
+				"role": "coach",
+				"reputation": 190,
+				"salary": 30000,
+				"contract_until": {"y": 2027, "m": 12}
+			}
+		}
+	]
+}
